@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Незалежна українська платформа, що об'єднує лідерів і громади для створення рішень, які зміцнюють країну.">
+  <meta name="theme-color" content="#0a1628">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Спадщина — Центр лідерства та відновлення України">
+  <meta property="og:description" content="Незалежна українська платформа, що об'єднує лідерів і громади для створення рішень, які зміцнюють країну.">
+  <meta property="og:type" content="website">
+  <title>Спадщина — Центр лідерства та відновлення України</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon - Tryzub-inspired -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a1628'/%3E%3Cpath d='M16 4 L18 12 L22 8 L20 16 L26 14 L20 18 L24 24 L18 20 L16 28 L14 20 L8 24 L12 18 L6 14 L12 16 L10 8 L14 12Z' fill='%23C8A84E' opacity='0.9'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ====== LOADING SCREEN ====== -->
+  <div class="loading-screen" id="loading">
+    <svg class="loading-screen__logo" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="80" height="80" rx="16" fill="#0a1628"/>
+      <path d="M40 12 L44 28 L52 20 L48 36 L60 32 L48 38 L56 52 L44 44 L40 60 L36 44 L24 52 L32 38 L20 32 L32 36 L28 20 L36 28Z" fill="#C8A84E" opacity="0.85"/>
+    </svg>
+    <div class="loading-screen__bar">
+      <div class="loading-screen__progress"></div>
+    </div>
+  </div>
+
+  <!-- ====== HEADER ====== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <!-- Logo -->
+      <a href="#hero" class="header__logo">
+        <svg class="header__logo-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="44" height="44" rx="10" fill="#0a1628" opacity="0"/>
+          <path d="M22 4 L24.5 14 L30 9 L27.5 19 L36 17 L27.5 21 L33 30 L24.5 25 L22 36 L19.5 25 L11 30 L16.5 21 L8 17 L16.5 19 L14 9 L19.5 14Z" fill="#C8A84E"/>
+        </svg>
+        <div class="header__logo-text">
+          <span class="header__logo-name">Спадщина</span>
+          <span class="header__logo-subtitle">Heritage</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#manifesto" class="nav__link" data-i18n="nav.about">Про нас</a></li>
+          <li><a href="#programs" class="nav__link" data-i18n="nav.programs">Програми</a></li>
+          <li><a href="#mission" class="nav__link" data-i18n="nav.research">Дослідження</a></li>
+          <li><a href="#audience" class="nav__link" data-i18n="nav.community">Спільнота</a></li>
+          <li><a href="#events" class="nav__link" data-i18n="nav.events">Події</a></li>
+          <li><a href="#news" class="nav__link" data-i18n="nav.news">Новини</a></li>
+          <li><a href="#contact" class="nav__link" data-i18n="nav.contact">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header__actions">
+        <button class="lang-switch" data-lang-switch aria-label="Switch language">EN</button>
+        <a href="#support" class="btn btn--gradient-border btn--sm" data-i18n="nav.support">Підтримати</a>
+        <!-- Burger -->
+        <button class="header__burger" aria-label="Menu">
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#manifesto" class="mobile-menu__link" data-i18n="nav.about">Про нас</a>
+    <a href="#programs" class="mobile-menu__link" data-i18n="nav.programs">Програми</a>
+    <a href="#mission" class="mobile-menu__link" data-i18n="nav.research">Дослідження</a>
+    <a href="#audience" class="mobile-menu__link" data-i18n="nav.community">Спільнота</a>
+    <a href="#events" class="mobile-menu__link" data-i18n="nav.events">Події</a>
+    <a href="#news" class="mobile-menu__link" data-i18n="nav.news">Новини</a>
+    <a href="#contact" class="mobile-menu__link" data-i18n="nav.contact">Контакти</a>
+    <a href="#support" class="mobile-menu__link" data-i18n="nav.support">Підтримати</a>
+  </div>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-slider" id="hero-bg-slider">
+      <!-- Slide 1: Video -->
+      <div class="hero__bg-slide active">
+        <video class="hero__video" autoplay muted loop playsinline poster="https://images.pexels.com/photos/3225529/pexels-photo-3225529.jpeg?auto=compress&cs=tinysrgb&w=1920">
+          <source src="https://videos.pexels.com/video-files/6394054/6394054-uhd_2560_1440_25fps.mp4" type="video/mp4">
+          <source src="https://videos.pexels.com/video-files/5765452/5765452-hd_1920_1080_30fps.mp4" type="video/mp4">
+        </video>
+      </div>
+      <!-- Slide 2: Kyiv -->
+      <div class="hero__bg-slide">
+        <img class="hero__bg-img" src="https://images.unsplash.com/photo-1639341267320-2d062b250c0d?q=80&w=1920&auto=format&fit=crop" alt="Kyiv" loading="lazy">
+      </div>
+      <!-- Slide 3: Ukrainian Military -->
+      <div class="hero__bg-slide">
+        <img class="hero__bg-img" src="https://images.unsplash.com/photo-1655456946098-a50949bd9e59?q=80&w=1920&auto=format&fit=crop" alt="Ukraine Military" loading="lazy">
+      </div>
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__pattern"></div>
+
+    <div class="hero__content">
+      <div class="hero__tagline" data-i18n="hero.tagline">Діалог · Лідерство · Рішення</div>
+      <h1 class="hero__title" data-i18n="hero.title">Українська платформа для діалогу, лідерства та рішень</h1>
+      <p class="hero__subtitle" data-i18n="hero.subtitle">Ми об'єднуємо лідерів держави, бізнесу, громад і культури, щоб перетворювати ідеї на практичні зміни для України.</p>
+      <div class="hero__cta">
+        <a href="#community" class="btn btn--primary btn--lg" data-i18n="hero.cta1">Приєднатися</a>
+        <a href="#support" class="btn btn--ghost btn--lg" data-i18n="hero.cta2">Підтримати</a>
+        <a href="#contact" class="btn btn--ghost btn--lg" data-i18n="hero.cta3">Стати партнером</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ====== MANIFESTO / WHO WE ARE ====== -->
+  <section class="section manifesto" id="manifesto">
+    <div class="container">
+      <div class="manifesto__content reveal">
+        <div class="section-label" data-i18n="manifesto.label">Хто ми</div>
+        <h2 class="section-title" data-i18n="manifesto.title">Незалежна платформа для майбутнього України</h2>
+        <div class="divider"></div>
+        <p class="manifesto__text" data-i18n="manifesto.text1">
+          Ми віримо, що сильна Україна починається з відповідального лідерства, якісної аналітики та культури відкритого діалогу.
+        </p>
+        <p class="manifesto__text" data-i18n="manifesto.text2">
+          Ми створюємо простір, у якому лідери держави, бізнесу, громадянського суспільства, освіти та культури можуть зустрічатися, слухати одне одного й разом формувати рішення, потрібні країні.
+        </p>
+        <p class="manifesto__text manifesto__text--accent" data-i18n="manifesto.text3">
+          Ми не створюємо шуму. Ми створюємо зміст. Ми не підміняємо діалог позицією сили. Ми будуємо середовище довіри. Ми не обмежуємося аналізом. Ми допомагаємо запускати зміни.
+        </p>
+      </div>
+
+      <!-- Values -->
+      <div class="manifesto__values">
+        <!-- Independence -->
+        <div class="manifesto__value reveal reveal-delay-1">
+          <div class="manifesto__value-icon">
+            <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 2L20 10H28L21.5 15L24 23L18 18.5L12 23L14.5 15L8 10H16L18 2Z"/>
+            </svg>
+          </div>
+          <h3 class="manifesto__value-title" data-i18n="manifesto.values.0.title">Незалежність думки</h3>
+          <p class="manifesto__value-text" data-i18n="manifesto.values.0.text">Наша діяльність ґрунтується на незалежності, доказовості та орієнтації на довгостроковий результат.</p>
+        </div>
+        <!-- Dialogue -->
+        <div class="manifesto__value reveal reveal-delay-2">
+          <div class="manifesto__value-icon">
+            <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 8h18a2 2 0 012 2v10a2 2 0 01-2 2H14l-6 5v-5H6a2 2 0 01-2-2V10a2 2 0 012-2z"/>
+              <path d="M12 6h18a2 2 0 012 2v10a2 2 0 01-2 2h-2v5l-6-5H12a2 2 0 01-2-2V8a2 2 0 012-2z" opacity="0.4"/>
+            </svg>
+          </div>
+          <h3 class="manifesto__value-title" data-i18n="manifesto.values.1.title">Повага до діалогу</h3>
+          <p class="manifesto__value-text" data-i18n="manifesto.values.1.text">Ми підтримуємо культуру публічної розмови, в якій цінуються аргументи та взаємна повага.</p>
+        </div>
+        <!-- Action -->
+        <div class="manifesto__value reveal reveal-delay-3">
+          <div class="manifesto__value-icon">
+            <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 4v12l8-4v12l-8-4v12M10 8l8 4-8 4 8 4-8 4" opacity="0.5"/>
+              <circle cx="18" cy="18" r="3"/>
+              <path d="M18 2a16 16 0 110 32 16 16 0 010-32z" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3 class="manifesto__value-title" data-i18n="manifesto.values.2.title">Дія на основі знань</h3>
+          <p class="manifesto__value-text" data-i18n="manifesto.values.2.text">Ми працюємо для того, щоб ідеї перетворювалися на рішення, а рішення — на сталий суспільний результат.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROGRAMS ====== -->
+  <section class="section programs" id="programs">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label" data-i18n="programs.label">Напрями діяльності</div>
+        <h2 class="section-title" data-i18n="programs.title">Що ми робимо</h2>
+      </div>
+
+      <div class="programs__slider">
+        <div class="programs__slider-track">
+          <!-- Card 1: Analytics -->
+          <div class="card card--program reveal reveal-delay-1">
+            <div class="card__icon">
+              <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 22V10l6 4 4-8 4 6 6-8v18z"/>
+              </svg>
+            </div>
+            <h3 class="card__title" data-i18n="programs.items.0.title">Аналітика та дослідження</h3>
+            <p class="card__text" data-i18n="programs.items.0.text">Готуємо незалежні дослідження, аналітичні записки та рекомендації для політики, які мають практичну користь для держави, громади та бізнесу.</p>
+            <a href="#" class="btn btn--secondary btn--sm" data-i18n="programs.items.0.cta">Дізнатися більше</a>
+          </div>
+
+          <!-- Card 2: Seminars -->
+          <div class="card card--program reveal reveal-delay-2">
+            <div class="card__icon">
+              <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="14" cy="8" r="4"/>
+                <circle cx="6" cy="14" r="3" opacity="0.6"/>
+                <circle cx="22" cy="14" r="3" opacity="0.6"/>
+                <path d="M4 24c0-4 4-7 10-7s10 3 10 7" opacity="0.4"/>
+              </svg>
+            </div>
+            <h3 class="card__title" data-i18n="programs.items.1.title">Семінари та діалогові клуби</h3>
+            <p class="card__text" data-i18n="programs.items.1.text">Проводимо закриті тематичні семінари, круглі столи та діалогові клуби для лідерів держави, бізнесу, науки, культури та громадського сектору.</p>
+            <a href="#" class="btn btn--secondary btn--sm" data-i18n="programs.items.1.cta">Дізнатися більше</a>
+          </div>
+
+          <!-- Card 3: Forums -->
+          <div class="card card--program reveal reveal-delay-3">
+            <div class="card__icon">
+              <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="4" width="24" height="16" rx="2"/>
+                <path d="M8 24h12M14 20v4" stroke-width="1.5" fill="none" stroke="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="card__title" data-i18n="programs.items.2.title">Публічні форуми</h3>
+            <p class="card__text" data-i18n="programs.items.2.text">Організуємо відкриті події, публічні дискусії та форуми для ширшої аудиторії, де різні групи суспільства можуть формулювати спільні рішення.</p>
+            <a href="#" class="btn btn--secondary btn--sm" data-i18n="programs.items.2.cta">Дізнатися більше</a>
+          </div>
+
+          <!-- Card 4: Education -->
+          <div class="card card--program reveal reveal-delay-4">
+            <div class="card__icon">
+              <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14 4L2 10l12 6 12-6-12-6z"/>
+                <path d="M6 13v8l8 4 8-4v-8" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3 class="card__title" data-i18n="programs.items.3.title">Освітні та лідерські програми</h3>
+            <p class="card__text" data-i18n="programs.items.3.text">Реалізуємо програми для нових лідерів, освітян, громадських діячів та молоді, які допомагають розвивати ціннісно-орієнтоване лідерство.</p>
+            <a href="#" class="btn btn--secondary btn--sm" data-i18n="programs.items.3.cta">Дізнатися більше</a>
+          </div>
+
+          <!-- Card 5: Pilot Projects -->
+          <div class="card card--program reveal reveal-delay-5">
+            <div class="card__icon">
+              <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14 2l3 9h9l-7 5 3 9-8-6-8 6 3-9-7-5h9z"/>
+              </svg>
+            </div>
+            <h3 class="card__title" data-i18n="programs.items.4.title">Пілотні проєкти</h3>
+            <p class="card__text" data-i18n="programs.items.4.text">Підтримуємо та запускаємо пілотні ініціативи для громад, регіонів і секторів, формуємо партнерські коаліції для масштабування рішень.</p>
+            <a href="#" class="btn btn--secondary btn--sm" data-i18n="programs.items.4.cta">Дізнатися більше</a>
+          </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="programs__slider-controls">
+          <div class="programs__slider-dots"></div>
+          <button class="programs__slider-btn" data-slider-prev aria-label="Previous">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 4l-6 6 6 6"/></svg>
+          </button>
+          <button class="programs__slider-btn" data-slider-next aria-label="Next">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MISSION / VISION / VALUES ====== -->
+  <section class="section mission-section" id="mission">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label section-label--light" data-i18n="mission.label">Наша основа</div>
+      </div>
+
+      <div class="mission__grid">
+        <!-- Mission -->
+        <div class="mission__card reveal reveal-delay-1">
+          <h3 class="mission__card-title" data-i18n="mission.mission.title">Місія</h3>
+          <p class="mission__card-text" data-i18n="mission.mission.text">Створювати платформу для діалогу, незалежної аналітики та спільних дій, які зміцнюють українське суспільство, державність і культуру відповідального лідерства.</p>
+        </div>
+
+        <!-- Vision -->
+        <div class="mission__card reveal reveal-delay-2">
+          <h3 class="mission__card-title" data-i18n="mission.vision.title">Бачення</h3>
+          <p class="mission__card-text" data-i18n="mission.vision.text">Україна, де лідери різних секторів системно співпрацюють, ухвалюють рішення на основі знань та довіри, а сильні громади стають основою розвитку країни.</p>
+        </div>
+
+        <!-- Values -->
+        <div class="mission__card reveal reveal-delay-3">
+          <h3 class="mission__card-title" data-i18n="mission.valuesTitle">Цінності</h3>
+          <ul class="mission__values-list">
+            <li class="mission__value-item" data-i18n="mission.valuesList.0">Незалежність думки та досліджень</li>
+            <li class="mission__value-item" data-i18n="mission.valuesList.1">Професіоналізм і наукова строгість</li>
+            <li class="mission__value-item" data-i18n="mission.valuesList.2">Відкритість і довіра</li>
+            <li class="mission__value-item" data-i18n="mission.valuesList.3">Діалог як метод вирішення викликів</li>
+            <li class="mission__value-item" data-i18n="mission.valuesList.4">Відповідальність перед суспільством</li>
+            <li class="mission__value-item" data-i18n="mission.valuesList.5">Довгострокова спрямованість і практичний вплив</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== AUDIENCE / FOR WHOM ====== -->
+  <section class="section audience" id="audience" data-bg-text="СПІЛЬНОТА">
+    <div class="container">
+      <div class="reveal" style="text-align:center; margin-bottom: var(--space-3xl);">
+        <div class="section-label section-label--light" style="justify-content:center;" data-i18n="audience.label">Для кого</div>
+        <h2 class="section-title section-title--light" data-i18n="audience.title">Наша спільнота</h2>
+      </div>
+
+      <div class="audience__grid">
+        <!-- Government -->
+        <div class="card--audience reveal reveal-delay-1">
+          <div class="card--audience__icon">
+            <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 2L4 8v2h20V8L14 2zM4 24h20v2H4v-2zM6 12h3v10H6zM12 12h4v10h-4zM19 12h3v10h-3z"/>
+            </svg>
+          </div>
+          <h3 class="card__title" data-i18n="audience.items.0.title">Управлінці</h3>
+          <p class="card__text" data-i18n="audience.items.0.text">Посадовці та лідери державного сектору</p>
+        </div>
+        <!-- Business -->
+        <div class="card--audience reveal reveal-delay-2">
+          <div class="card--audience__icon">
+            <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 22V10l6 4 4-8 4 6 6-8v18H4z"/>
+            </svg>
+          </div>
+          <h3 class="card__title" data-i18n="audience.items.1.title">Підприємці</h3>
+          <p class="card__text" data-i18n="audience.items.1.text">Бізнес-лідери та інноватори</p>
+        </div>
+        <!-- Civic -->
+        <div class="card--audience reveal reveal-delay-3">
+          <div class="card--audience__icon">
+            <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="14" cy="10" r="5"/>
+              <path d="M7 24c0-4 3-7 7-7s7 3 7 7"/>
+              <path d="M20 8a3 3 0 110 6M23 24c0-3-2-5-4-6" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="card__title" data-i18n="audience.items.2.title">Громадські лідери</h3>
+          <p class="card__text" data-i18n="audience.items.2.text">Активісти та лідери громад</p>
+        </div>
+        <!-- Education -->
+        <div class="card--audience reveal reveal-delay-4">
+          <div class="card--audience__icon">
+            <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 4L2 10l12 6 12-6-12-6z"/>
+              <path d="M6 13v7l8 4 8-4v-7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="card__title" data-i18n="audience.items.3.title">Освітяни</h3>
+          <p class="card__text" data-i18n="audience.items.3.text">Дослідники та науковці</p>
+        </div>
+        <!-- Culture -->
+        <div class="card--audience reveal reveal-delay-5">
+          <div class="card--audience__icon">
+            <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="14" cy="14" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 10c2-3 6-3 8 0M10 18c2 3 6 3 8 0M14 4v24M4 14h24" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="card__title" data-i18n="audience.items.4.title">Культурні діячі</h3>
+          <p class="card__text" data-i18n="audience.items.4.text">Митці та культурні лідери</p>
+        </div>
+        <!-- International -->
+        <div class="card--audience reveal reveal-delay-6">
+          <div class="card--audience__icon">
+            <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="14" cy="14" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <ellipse cx="14" cy="14" rx="5" ry="11" fill="none" stroke="currentColor" stroke-width="1"/>
+              <line x1="3" y1="10" x2="25" y2="10" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+              <line x1="3" y1="18" x2="25" y2="18" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="card__title" data-i18n="audience.items.5.title">Міжнародні партнери</h3>
+          <p class="card__text" data-i18n="audience.items.5.text">Організації та експерти з усього світу</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== COMMUNITY ====== -->
+  <section class="section community" id="community">
+    <div class="container">
+      <div class="community__inner">
+        <div class="reveal reveal--left">
+          <div class="section-label" data-i18n="community.label">Спільнота</div>
+          <h2 class="section-title" data-i18n="community.title">Станьте частиною спільноти змін</h2>
+          <div class="divider"></div>
+          <p class="community__text" data-i18n="community.text">
+            Приєднуйтесь до спільноти, яка будує сильну Україну через ідеї, лідерство та співпрацю. Ми об'єднуємо людей, які можуть змінювати країну, і перетворюємо ідеї на дії.
+          </p>
+          <a href="#contact" class="btn btn--primary btn--lg" data-i18n="community.cta">Подати заявку на членство</a>
+        </div>
+
+        <div class="community__stats reveal reveal--right">
+          <div class="community__stat">
+            <div class="stat__number" data-counter="500+">0</div>
+            <div class="stat__label" data-i18n="community.stats.0.label">Учасників спільноти</div>
+          </div>
+          <div class="community__stat">
+            <div class="stat__number" data-counter="50+">0</div>
+            <div class="stat__label" data-i18n="community.stats.1.label">Проведених подій</div>
+          </div>
+          <div class="community__stat">
+            <div class="stat__number" data-counter="25+">0</div>
+            <div class="stat__label" data-i18n="community.stats.2.label">Регіонів України</div>
+          </div>
+          <div class="community__stat">
+            <div class="stat__number" data-counter="15+">0</div>
+            <div class="stat__label" data-i18n="community.stats.3.label">Міжнародних партнерів</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== EVENTS ====== -->
+  <section class="section events" id="events">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label" data-i18n="events.label">Найближчі події</div>
+        <h2 class="section-title" data-i18n="events.title">Календар подій</h2>
+      </div>
+
+      <div class="events__grid">
+        <!-- Event 1 -->
+        <div class="card card--event reveal reveal-delay-1">
+          <div class="card--event__date">
+            <div class="card--event__date-day">15</div>
+            <div class="card--event__date-month">Лип</div>
+          </div>
+          <div>
+            <span class="card--event__type card--event__type--forum" data-i18n="events.items.0.type">Публічний форум</span>
+            <h3 class="card__title" data-i18n="events.items.0.title">Форум «Відбудова та громади»</h3>
+            <div class="card--event__location">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13s4.5-4 4.5-7.5C11.5 3 9.5 1 7 1z" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="5.5" r="1.5" stroke="currentColor" stroke-width="1.2"/></svg>
+              <span data-i18n="events.items.0.location">Київ, Україна</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="card card--event reveal reveal-delay-2">
+          <div class="card--event__date">
+            <div class="card--event__date-day">22</div>
+            <div class="card--event__date-month">Лип</div>
+          </div>
+          <div>
+            <span class="card--event__type card--event__type--seminar" data-i18n="events.items.1.type">Семінар</span>
+            <h3 class="card__title" data-i18n="events.items.1.title">Закритий семінар: Економіка довіри</h3>
+            <div class="card--event__location">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13s4.5-4 4.5-7.5C11.5 3 9.5 1 7 1z" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="5.5" r="1.5" stroke="currentColor" stroke-width="1.2"/></svg>
+              <span data-i18n="events.items.1.location">Онлайн</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="card card--event reveal reveal-delay-3">
+          <div class="card--event__date">
+            <div class="card--event__date-day">05</div>
+            <div class="card--event__date-month">Сер</div>
+          </div>
+          <div>
+            <span class="card--event__type card--event__type--program" data-i18n="events.items.2.type">Програма</span>
+            <h3 class="card__title" data-i18n="events.items.2.title">Лідерська програма: Нове покоління</h3>
+            <div class="card--event__location">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13s4.5-4 4.5-7.5C11.5 3 9.5 1 7 1z" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="5.5" r="1.5" stroke="currentColor" stroke-width="1.2"/></svg>
+              <span data-i18n="events.items.2.location">Львів, Україна</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="card card--event reveal reveal-delay-4">
+          <div class="card--event__date">
+            <div class="card--event__date-day">18</div>
+            <div class="card--event__date-month">Сер</div>
+          </div>
+          <div>
+            <span class="card--event__type card--event__type--roundtable" data-i18n="events.items.3.type">Круглий стіл</span>
+            <h3 class="card__title" data-i18n="events.items.3.title">Круглий стіл: Демократичні інституції</h3>
+            <div class="card--event__location">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13s4.5-4 4.5-7.5C11.5 3 9.5 1 7 1z" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="5.5" r="1.5" stroke="currentColor" stroke-width="1.2"/></svg>
+              <span data-i18n="events.items.3.location">Київ, Україна</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="events__cta reveal">
+        <a href="#" class="btn btn--dark btn--lg" data-i18n="events.cta">Дослідити календар подій</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NEWS ====== -->
+  <section class="section news" id="news">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label" data-i18n="news.label">Останні новини</div>
+        <h2 class="section-title" data-i18n="news.title">Новини та аналітика</h2>
+      </div>
+
+      <div class="news__grid">
+        <!-- News 1 -->
+        <div class="card reveal reveal-delay-1">
+          <div class="card__image-wrapper hover-zoom">
+            <img class="card__image" src="https://images.pexels.com/photos/2842459/pexels-photo-2842459.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Відбудова України" loading="lazy">
+          </div>
+          <div class="card__body">
+            <div class="card__category" data-i18n="news.items.0.category">Аналітика</div>
+            <h3 class="card__title" data-i18n="news.items.0.title">Відбудова України: нові підходи до регіонального розвитку</h3>
+            <div class="card__meta">
+              <span class="card__meta-item" data-i18n="news.items.0.date">10 червня 2026</span>
+              <span class="card__meta-item" data-i18n="news.items.0.readTime">8 хв</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- News 2 -->
+        <div class="card reveal reveal-delay-2">
+          <div class="card__image-wrapper hover-zoom">
+            <img class="card__image" src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Форум Спадщини" loading="lazy">
+          </div>
+          <div class="card__body">
+            <div class="card__category" data-i18n="news.items.1.category">Подія</div>
+            <h3 class="card__title" data-i18n="news.items.1.title">Підсумки першого відкритого форуму «Спадщини»</h3>
+            <div class="card__meta">
+              <span class="card__meta-item" data-i18n="news.items.1.date">5 червня 2026</span>
+              <span class="card__meta-item" data-i18n="news.items.1.readTime">5 хв</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- News 3 -->
+        <div class="card reveal reveal-delay-3">
+          <div class="card__image-wrapper hover-zoom">
+            <img class="card__image" src="https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Лідерство в Україні" loading="lazy">
+          </div>
+          <div class="card__body">
+            <div class="card__category" data-i18n="news.items.2.category">Дослідження</div>
+            <h3 class="card__title" data-i18n="news.items.2.title">Культура лідерства в Україні: стан та перспективи</h3>
+            <div class="card__meta">
+              <span class="card__meta-item" data-i18n="news.items.2.date">28 травня 2026</span>
+              <span class="card__meta-item" data-i18n="news.items.2.readTime">12 хв</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="news__cta reveal">
+        <a href="#" class="btn btn--secondary btn--lg" data-i18n="news.cta">Усі новини</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SUPPORT ====== -->
+  <section class="section support-section" id="support">
+    <div class="container">
+      <div class="support__header reveal">
+        <div class="section-label section-label--light" style="justify-content:center;" data-i18n="support.label">Підтримка</div>
+        <h2 class="section-title section-title--light" style="text-align:center;" data-i18n="support.title">Підтримайте нашу місію</h2>
+        <p class="support__header-text" data-i18n="support.text" style="text-align:center;">Ваша підтримка дає змогу реалізовувати програми, семінари та дослідження для розвитку України.</p>
+      </div>
+
+      <div class="support__grid">
+        <!-- Donate -->
+        <div class="card--support reveal reveal-delay-1">
+          <div style="font-size:2rem; margin-bottom: var(--space-md);">💛</div>
+          <h3 class="card__title" data-i18n="support.options.0.title">Донат</h3>
+          <p class="card__text" data-i18n="support.options.0.text">Зробіть внесок у розвиток платформи</p>
+          <a href="#" class="btn btn--primary btn--sm" data-i18n="support.options.0.cta">Підтримати</a>
+        </div>
+        <!-- Partnership -->
+        <div class="card--support reveal reveal-delay-2">
+          <div style="font-size:2rem; margin-bottom: var(--space-md);">🤝</div>
+          <h3 class="card__title" data-i18n="support.options.1.title">Партнерство</h3>
+          <p class="card__text" data-i18n="support.options.1.text">Запропонуйте партнерство для реалізації проєктів</p>
+          <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="support.options.1.cta">Стати партнером</a>
+        </div>
+        <!-- Membership -->
+        <div class="card--support reveal reveal-delay-3">
+          <div style="font-size:2rem; margin-bottom: var(--space-md);">🏛️</div>
+          <h3 class="card__title" data-i18n="support.options.2.title">Членство</h3>
+          <p class="card__text" data-i18n="support.options.2.text">Станьте частиною спільноти</p>
+          <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="support.options.2.cta">Подати заявку</a>
+        </div>
+        <!-- Corporate -->
+        <div class="card--support reveal reveal-delay-4">
+          <div style="font-size:2rem; margin-bottom: var(--space-md);">🏢</div>
+          <h3 class="card__title" data-i18n="support.options.3.title">Корпоративна підтримка</h3>
+          <p class="card__text" data-i18n="support.options.3.text">Програми для бізнесу та компаній</p>
+          <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="support.options.3.cta">Дізнатися більше</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label" data-i18n="contact.label">Контакти</div>
+        <h2 class="section-title" data-i18n="contact.title">Зв'яжіться з нами</h2>
+      </div>
+
+      <div class="contact__inner">
+        <!-- Form -->
+        <form class="contact__form reveal reveal--left" id="contact-form">
+          <div class="form-group">
+            <label class="form-label" for="contact-name" data-i18n="contact.form.name">Ваше ім'я</label>
+            <input type="text" class="form-input" id="contact-name" data-i18n-placeholder="contact.form.name" placeholder="Ваше ім'я" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contact-email" data-i18n="contact.form.email">Email</label>
+            <input type="email" class="form-input" id="contact-email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contact-subject" data-i18n="contact.form.subject">Тема</label>
+            <input type="text" class="form-input" id="contact-subject" data-i18n-placeholder="contact.form.subject" placeholder="Тема">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contact-message" data-i18n="contact.form.message">Повідомлення</label>
+            <textarea class="form-textarea" id="contact-message" data-i18n-placeholder="contact.form.message" placeholder="Повідомлення" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg" style="width:100%;" data-i18n="contact.form.submit">Надіслати</button>
+        </form>
+
+        <!-- Info -->
+        <div class="contact__info reveal reveal--right">
+          <div class="contact__info-item">
+            <div class="contact__info-icon">
+              <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 4h16v12H2V4zm0 0l8 6 8-6"/></svg>
+            </div>
+            <div>
+              <div class="contact__info-label">Email</div>
+              <div class="contact__info-value" data-i18n="contact.info.email">info@spadshchyna.org.ua</div>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <div class="contact__info-icon">
+              <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 1C6.5 1 3.5 4 3.5 7.5C3.5 12 10 19 10 19s6.5-7 6.5-11.5C16.5 4 13.5 1 10 1z"/><circle cx="10" cy="7.5" r="2.5" fill="#0a1628"/></svg>
+            </div>
+            <div>
+              <div class="contact__info-label" data-i18n="contact.info.addressLabel">Адреса</div>
+              <div class="contact__info-value" data-i18n="contact.info.address">Київ, Україна</div>
+            </div>
+          </div>
+
+          <div style="margin-top: var(--space-2xl);">
+            <div class="contact__info-label" data-i18n="contact.info.social">Слідкуйте за нами</div>
+            <div class="contact__social">
+              <!-- LinkedIn -->
+              <a href="#" class="contact__social-link" aria-label="LinkedIn">
+                <svg viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg"><path d="M4.5 2.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM1.5 5.5h3V16h-3V5.5zM6.5 5.5h3v1.4c.4-.8 1.5-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.9V16h-3v-5.2c0-1.2 0-2.8-1.7-2.8-1.7 0-2 1.3-2 2.7V16h-3V5.5z"/></svg>
+              </a>
+              <!-- Facebook -->
+              <a href="#" class="contact__social-link" aria-label="Facebook">
+                <svg viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg"><path d="M16 1H2a1 1 0 00-1 1v14a1 1 0 001 1h7.5v-6H7.5V8.5h2V7c0-2 1.2-3 3-3 .8 0 1.5.1 1.7.1v2.1h-1.2c-.9 0-1.1.4-1.1 1.1V8.5H14l-.4 2.5h-1.6v6H16a1 1 0 001-1V2a1 1 0 00-1-1z"/></svg>
+              </a>
+              <!-- Telegram -->
+              <a href="#" class="contact__social-link" aria-label="Telegram">
+                <svg viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg"><path d="M16.5 1.5l-2.5 14-5-4.5-2.5 3v-4l9-9.5-11 7-3.5-1.5 15-5z"/></svg>
+              </a>
+              <!-- YouTube -->
+              <a href="#" class="contact__social-link" aria-label="YouTube">
+                <svg viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg"><path d="M16.8 5.2s-.2-1.2-.7-1.7c-.6-.7-1.4-.7-1.7-.7C12 2.5 9 2.5 9 2.5s-3 0-5.4.3c-.3 0-1.1 0-1.7.7-.5.5-.7 1.7-.7 1.7S1 6.6 1 8v1.3c0 1.4.2 2.8.2 2.8s.2 1.2.7 1.7c.6.7 1.5.7 1.9.7C5.2 14.7 9 15 9 15s3 0 5.4-.3c.3 0 1.1 0 1.7-.7.5-.5.7-1.7.7-1.7s.2-1.4.2-2.8V8c0-1.4-.2-2.8-.2-2.8zM7.5 11.5V6l4.5 2.8-4.5 2.7z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" id="footer" data-bg-text="СПАДЩИНА">
+    <div class="container">
+      <!-- Ornament divider -->
+      <div style="width:100%; height:1px; background: linear-gradient(90deg, transparent, var(--color-gold-400), transparent); margin-bottom:0; opacity:0.3;"></div>
+
+      <div class="footer__top">
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo">
+            <svg class="footer__logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 4L22.5 13 L28 8.5 L25.5 17.5 L34 15.5 L25.5 19.5 L31 27.5 L22.5 23 L20 33 L17.5 23 L9 27.5 L14.5 19.5 L6 15.5 L14.5 17.5 L12 8.5 L17.5 13Z" fill="#C8A84E"/>
+            </svg>
+            <span class="footer__logo-name" data-i18n="footer.logoName">Спадщина</span>
+          </a>
+          <p class="footer__description" data-i18n="footer.description">
+            Незалежна українська громадська організація, що поєднує аналітику, діалог і лідерські програми для розвитку країни.
+          </p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 2a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0zM1 4.5h2.5V12H1V4.5zM5 4.5h2.5v1.1c.3-.6 1.2-1.4 2.5-1.4 2.6 0 3 1.7 3 3.9V12h-2.5v-4.2c0-1 0-2.2-1.4-2.2-1.4 0-1.6 1.1-1.6 2.2V12H5V4.5z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <svg viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><path d="M12.5 1H1.5a.5.5 0 00-.5.5v11a.5.5 0 00.5.5H7v-5H5.5V6H7V5c0-1.6 1-2.4 2.3-2.4.7 0 1.2.1 1.4.1v1.7h-1c-.7 0-.8.3-.8.9V6h1.8l-.3 2H9v5h3.5a.5.5 0 00.5-.5V1.5a.5.5 0 00-.5-.5z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Telegram">
+              <svg viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><path d="M13 1l-2 11-4-3.5-2 2.5v-3.2l7-7.5-8.5 5.5L1 4l12-3z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">
+              <svg viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><path d="M13 4s-.1-1-.5-1.3c-.5-.6-1.1-.6-1.4-.6C9.2 2 7 2 7 2s-2.2 0-4.1.1c-.3 0-.9 0-1.4.6C1.1 3 1 4 1 4S.8 5.1.8 6.2v1c0 1.1.2 2.2.2 2.2s.1 1 .5 1.3c.5.6 1.2.6 1.5.6 1.1.1 4 .2 4 .2s2.2 0 4.1-.2c.3 0 .9 0 1.4-.6.4-.4.5-1.3.5-1.3s.2-1.1.2-2.2v-1c0-1.1-.2-2.2-.2-2.2zM6 9V5l3.5 2L6 9z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 1 -->
+        <div>
+          <h4 class="footer__col-title" data-i18n="footer.col1Title">Організація</h4>
+          <a href="#manifesto" class="footer__link" data-i18n="footer.col1Links.0">Про нас</a>
+          <a href="#mission" class="footer__link" data-i18n="footer.col1Links.1">Місія</a>
+          <a href="#" class="footer__link" data-i18n="footer.col1Links.2">Команда</a>
+          <a href="#" class="footer__link" data-i18n="footer.col1Links.3">Статут</a>
+          <a href="#" class="footer__link" data-i18n="footer.col1Links.4">Прозорість</a>
+        </div>
+
+        <!-- Column 2 -->
+        <div>
+          <h4 class="footer__col-title" data-i18n="footer.col2Title">Діяльність</h4>
+          <a href="#programs" class="footer__link" data-i18n="footer.col2Links.0">Програми</a>
+          <a href="#mission" class="footer__link" data-i18n="footer.col2Links.1">Дослідження</a>
+          <a href="#events" class="footer__link" data-i18n="footer.col2Links.2">Події</a>
+          <a href="#news" class="footer__link" data-i18n="footer.col2Links.3">Новини</a>
+          <a href="#audience" class="footer__link" data-i18n="footer.col2Links.4">Спільнота</a>
+        </div>
+
+        <!-- Column 3 -->
+        <div>
+          <h4 class="footer__col-title" data-i18n="footer.col3Title">Правове</h4>
+          <a href="#" class="footer__link" data-i18n="footer.col3Links.0">Умови використання</a>
+          <a href="#" class="footer__link" data-i18n="footer.col3Links.1">Політика приватності</a>
+          <a href="#" class="footer__link" data-i18n="footer.col3Links.2">Статут організації</a>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer__bottom">
+        <span class="footer__copyright" data-i18n="footer.copyright">© 2026 «Спадщина» — Центр лідерства та відновлення України. Усі права захищено.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

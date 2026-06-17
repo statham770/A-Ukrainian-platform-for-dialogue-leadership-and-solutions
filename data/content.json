@@ -1,0 +1,456 @@
+{
+  "ua": {
+    "meta": {
+      "title": "Спадщина — Центр лідерства та відновлення України",
+      "description": "Незалежна українська платформа, що об'єднує лідерів і громади для створення рішень, які зміцнюють країну."
+    },
+    "nav": {
+      "about": "Про нас",
+      "programs": "Програми",
+      "research": "Дослідження",
+      "community": "Спільнота",
+      "events": "Події",
+      "news": "Новини",
+      "contact": "Контакти",
+      "support": "Підтримати",
+      "langSwitch": "EN"
+    },
+    "hero": {
+      "tagline": "Діалог · Лідерство · Рішення",
+      "title": "Українська платформа для діалогу, лідерства та рішень",
+      "subtitle": "Ми об'єднуємо лідерів держави, бізнесу, громад і культури, щоб перетворювати ідеї на практичні зміни для України.",
+      "cta1": "Приєднатися",
+      "cta2": "Підтримати",
+      "cta3": "Стати партнером"
+    },
+    "manifesto": {
+      "label": "Хто ми",
+      "title": "Незалежна платформа для майбутнього України",
+      "text1": "Ми віримо, що сильна Україна починається з відповідального лідерства, якісної аналітики та культури відкритого діалогу.",
+      "text2": "Ми створюємо простір, у якому лідери держави, бізнесу, громадянського суспільства, освіти та культури можуть зустрічатися, слухати одне одного й разом формувати рішення, потрібні країні.",
+      "text3": "Ми не створюємо шуму. Ми створюємо зміст. Ми не підміняємо діалог позицією сили. Ми будуємо середовище довіри. Ми не обмежуємося аналізом. Ми допомагаємо запускати зміни.",
+      "values": [
+        {
+          "icon": "independence",
+          "title": "Незалежність думки",
+          "text": "Наша діяльність ґрунтується на незалежності, доказовості та орієнтації на довгостроковий результат."
+        },
+        {
+          "icon": "dialogue",
+          "title": "Повага до діалогу",
+          "text": "Ми підтримуємо культуру публічної розмови, в якій цінуються аргументи та взаємна повага."
+        },
+        {
+          "icon": "action",
+          "title": "Дія на основі знань",
+          "text": "Ми працюємо для того, щоб ідеї перетворювалися на рішення, а рішення — на сталий суспільний результат."
+        }
+      ]
+    },
+    "programs": {
+      "label": "Напрями діяльності",
+      "title": "Що ми робимо",
+      "items": [
+        {
+          "title": "Аналітика та дослідження",
+          "text": "Готуємо незалежні дослідження, аналітичні записки та рекомендації для політики, які мають практичну користь для держави, громади та бізнесу.",
+          "cta": "Дізнатися більше"
+        },
+        {
+          "title": "Семінари та діалогові клуби",
+          "text": "Проводимо закриті тематичні семінари, круглі столи та діалогові клуби для лідерів держави, бізнесу, науки, культури та громадського сектору.",
+          "cta": "Дізнатися більше"
+        },
+        {
+          "title": "Публічні форуми",
+          "text": "Організуємо відкриті події, публічні дискусії та форуми для ширшої аудиторії, де різні групи суспільства можуть формулювати спільні рішення.",
+          "cta": "Дізнатися більше"
+        },
+        {
+          "title": "Освітні та лідерські програми",
+          "text": "Реалізуємо програми для нових лідерів, освітян, громадських діячів та молоді, які допомагають розвивати ціннісно-орієнтоване лідерство.",
+          "cta": "Дізнатися більше"
+        },
+        {
+          "title": "Пілотні проєкти",
+          "text": "Підтримуємо та запускаємо пілотні ініціативи для громад, регіонів і секторів, формуємо партнерські коаліції для масштабування рішень.",
+          "cta": "Дізнатися більше"
+        }
+      ]
+    },
+    "mission": {
+      "label": "Наша основа",
+      "mission": {
+        "title": "Місія",
+        "text": "Створювати платформу для діалогу, незалежної аналітики та спільних дій, які зміцнюють українське суспільство, державність і культуру відповідального лідерства."
+      },
+      "vision": {
+        "title": "Бачення",
+        "text": "Україна, де лідери різних секторів системно співпрацюють, ухвалюють рішення на основі знань та довіри, а сильні громади стають основою розвитку країни."
+      },
+      "valuesTitle": "Цінності",
+      "valuesList": [
+        "Незалежність думки та досліджень",
+        "Професіоналізм і наукова строгість",
+        "Відкритість і довіра",
+        "Діалог як метод вирішення викликів",
+        "Відповідальність перед суспільством",
+        "Довгострокова спрямованість і практичний вплив"
+      ]
+    },
+    "audience": {
+      "label": "Для кого",
+      "title": "Наша спільнота",
+      "items": [
+        { "icon": "government", "title": "Управлінці", "text": "Посадовці та лідери державного сектору" },
+        { "icon": "business", "title": "Підприємці", "text": "Бізнес-лідери та інноватори" },
+        { "icon": "civic", "title": "Громадські лідери", "text": "Активісти та лідери громад" },
+        { "icon": "education", "title": "Освітяни", "text": "Дослідники та науковці" },
+        { "icon": "culture", "title": "Культурні діячі", "text": "Митці та культурні лідери" },
+        { "icon": "international", "title": "Міжнародні партнери", "text": "Організації та експерти з усього світу" }
+      ]
+    },
+    "community": {
+      "label": "Спільнота",
+      "title": "Станьте частиною спільноти змін",
+      "text": "Приєднуйтесь до спільноти, яка будує сильну Україну через ідеї, лідерство та співпрацю. Ми об'єднуємо людей, які можуть змінювати країну, і перетворюємо ідеї на дії.",
+      "cta": "Подати заявку на членство",
+      "stats": [
+        { "number": "500+", "label": "Учасників спільноти" },
+        { "number": "50+", "label": "Проведених подій" },
+        { "number": "25+", "label": "Регіонів України" },
+        { "number": "15+", "label": "Міжнародних партнерів" }
+      ]
+    },
+    "events": {
+      "label": "Найближчі події",
+      "title": "Календар подій",
+      "cta": "Дослідити календар подій",
+      "items": [
+        {
+          "date": "15 липня 2026",
+          "time": "10:00",
+          "title": "Форум «Відбудова та громади»",
+          "location": "Київ, Україна",
+          "type": "Публічний форум",
+          "category": "forum"
+        },
+        {
+          "date": "22 липня 2026",
+          "time": "14:00",
+          "title": "Закритий семінар: Економіка довіри",
+          "location": "Онлайн",
+          "type": "Семінар",
+          "category": "seminar"
+        },
+        {
+          "date": "5 серпня 2026",
+          "time": "09:00",
+          "title": "Лідерська програма: Нове покоління",
+          "location": "Львів, Україна",
+          "type": "Програма",
+          "category": "program"
+        },
+        {
+          "date": "18 серпня 2026",
+          "time": "16:00",
+          "title": "Круглий стіл: Демократичні інституції",
+          "location": "Київ, Україна",
+          "type": "Круглий стіл",
+          "category": "roundtable"
+        }
+      ]
+    },
+    "news": {
+      "label": "Останні новини",
+      "title": "Новини та аналітика",
+      "cta": "Усі новини",
+      "items": [
+        {
+          "category": "Аналітика",
+          "title": "Відбудова України: нові підходи до регіонального розвитку",
+          "date": "10 червня 2026",
+          "readTime": "8 хв"
+        },
+        {
+          "category": "Подія",
+          "title": "Підсумки першого відкритого форуму «Спадщини»",
+          "date": "5 червня 2026",
+          "readTime": "5 хв"
+        },
+        {
+          "category": "Дослідження",
+          "title": "Культура лідерства в Україні: стан та перспективи",
+          "date": "28 травня 2026",
+          "readTime": "12 хв"
+        }
+      ]
+    },
+    "support": {
+      "label": "Підтримка",
+      "title": "Підтримайте нашу місію",
+      "text": "Ваша підтримка дає змогу реалізовувати програми, семінари та дослідження для розвитку України.",
+      "options": [
+        { "title": "Донат", "text": "Зробіть внесок у розвиток платформи", "cta": "Підтримати" },
+        { "title": "Партнерство", "text": "Запропонуйте партнерство для реалізації проєктів", "cta": "Стати партнером" },
+        { "title": "Членство", "text": "Станьте частиною спільноти", "cta": "Подати заявку" },
+        { "title": "Корпоративна підтримка", "text": "Програми для бізнесу та компаній", "cta": "Дізнатися більше" }
+      ]
+    },
+    "contact": {
+      "label": "Контакти",
+      "title": "Зв'яжіться з нами",
+      "form": {
+        "name": "Ваше ім'я",
+        "email": "Email",
+        "subject": "Тема",
+        "message": "Повідомлення",
+        "submit": "Надіслати"
+      },
+      "info": {
+        "email": "info@spadshchyna.org.ua",
+        "address": "Київ, Україна",
+        "addressLabel": "Адреса",
+        "social": "Слідкуйте за нами"
+      }
+    },
+    "footer": {
+      "description": "Незалежна українська громадська організація, що поєднує аналітику, діалог і лідерські програми для розвитку країни.",
+      "col1Title": "Організація",
+      "col1Links": ["Про нас", "Місія", "Команда", "Статут", "Прозорість"],
+      "col2Title": "Діяльність",
+      "col2Links": ["Програми", "Дослідження", "Події", "Новини", "Спільнота"],
+      "col3Title": "Правове",
+      "col3Links": ["Умови використання", "Політика приватності", "Статут організації"],
+      "logoName": "Спадщина",
+      "copyright": "© 2026 «Спадщина» — Центр лідерства та відновлення України. Усі права захищено."
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Heritage — Center for Leadership and Restoration of Ukraine",
+      "description": "An independent Ukrainian platform uniting leaders and communities to create solutions that strengthen the country."
+    },
+    "nav": {
+      "about": "About",
+      "programs": "Programs",
+      "research": "Research",
+      "community": "Community",
+      "events": "Events",
+      "news": "News",
+      "contact": "Contact",
+      "support": "Support",
+      "langSwitch": "UA"
+    },
+    "hero": {
+      "tagline": "Dialogue · Leadership · Solutions",
+      "title": "A Ukrainian platform for dialogue, leadership and solutions",
+      "subtitle": "We unite leaders of government, business, communities and culture to transform ideas into practical change for Ukraine.",
+      "cta1": "Join Us",
+      "cta2": "Support",
+      "cta3": "Partner With Us"
+    },
+    "manifesto": {
+      "label": "Who We Are",
+      "title": "An independent platform for Ukraine's future",
+      "text1": "We believe that a strong Ukraine begins with responsible leadership, quality analytics and a culture of open dialogue.",
+      "text2": "We create a space where leaders of government, business, civil society, education and culture can meet, listen to each other and together shape the solutions the country needs.",
+      "text3": "We don't create noise. We create substance. We don't replace dialogue with force. We build an environment of trust. We don't stop at analysis. We help launch change.",
+      "values": [
+        {
+          "icon": "independence",
+          "title": "Independence of thought",
+          "text": "Our work is grounded in independence, evidence and orientation toward long-term results."
+        },
+        {
+          "icon": "dialogue",
+          "title": "Respect for dialogue",
+          "text": "We support a culture of public discourse where arguments and mutual respect are valued."
+        },
+        {
+          "icon": "action",
+          "title": "Knowledge-based action",
+          "text": "We work to transform ideas into decisions, and decisions into lasting societal impact."
+        }
+      ]
+    },
+    "programs": {
+      "label": "Areas of Work",
+      "title": "What We Do",
+      "items": [
+        {
+          "title": "Analytics & Research",
+          "text": "We prepare independent research, analytical briefs and policy recommendations with practical value for government, communities and business.",
+          "cta": "Learn More"
+        },
+        {
+          "title": "Seminars & Dialogue Clubs",
+          "text": "We conduct closed thematic seminars, roundtables and dialogue clubs for leaders of government, business, science, culture and civil society.",
+          "cta": "Learn More"
+        },
+        {
+          "title": "Public Forums",
+          "text": "We organize open events, public discussions and forums where diverse groups of society can formulate shared solutions.",
+          "cta": "Learn More"
+        },
+        {
+          "title": "Educational & Leadership Programs",
+          "text": "We implement programs for emerging leaders, educators, civic activists and youth to develop values-based leadership.",
+          "cta": "Learn More"
+        },
+        {
+          "title": "Pilot Projects",
+          "text": "We support and launch pilot initiatives for communities, regions and sectors, forming partner coalitions to scale solutions.",
+          "cta": "Learn More"
+        }
+      ]
+    },
+    "mission": {
+      "label": "Our Foundation",
+      "mission": {
+        "title": "Mission",
+        "text": "To create a platform for dialogue, independent analytics and collective action that strengthens Ukrainian society, statehood and a culture of responsible leadership."
+      },
+      "vision": {
+        "title": "Vision",
+        "text": "A Ukraine where leaders across sectors systematically collaborate, make decisions based on knowledge and trust, and strong communities become the foundation of national development."
+      },
+      "valuesTitle": "Values",
+      "valuesList": [
+        "Independence of thought and research",
+        "Professionalism and academic rigor",
+        "Openness and trust",
+        "Dialogue as a method for addressing challenges",
+        "Responsibility to society",
+        "Long-term orientation and practical impact"
+      ]
+    },
+    "audience": {
+      "label": "For Whom",
+      "title": "Our Community",
+      "items": [
+        { "icon": "government", "title": "Government Leaders", "text": "Officials and public sector leaders" },
+        { "icon": "business", "title": "Entrepreneurs", "text": "Business leaders and innovators" },
+        { "icon": "civic", "title": "Civic Leaders", "text": "Activists and community leaders" },
+        { "icon": "education", "title": "Educators", "text": "Researchers and academics" },
+        { "icon": "culture", "title": "Cultural Leaders", "text": "Artists and cultural figures" },
+        { "icon": "international", "title": "International Partners", "text": "Organizations and experts worldwide" }
+      ]
+    },
+    "community": {
+      "label": "Community",
+      "title": "Become part of the community of change",
+      "text": "Join a community building a strong Ukraine through ideas, leadership and collaboration. We unite people who can change the country and transform ideas into action.",
+      "cta": "Apply for Membership",
+      "stats": [
+        { "number": "500+", "label": "Community Members" },
+        { "number": "50+", "label": "Events Held" },
+        { "number": "25+", "label": "Regions of Ukraine" },
+        { "number": "15+", "label": "International Partners" }
+      ]
+    },
+    "events": {
+      "label": "Upcoming Events",
+      "title": "Event Calendar",
+      "cta": "Explore Event Calendar",
+      "items": [
+        {
+          "date": "July 15, 2026",
+          "time": "10:00",
+          "title": "Forum: Restoration & Communities",
+          "location": "Kyiv, Ukraine",
+          "type": "Public Forum",
+          "category": "forum"
+        },
+        {
+          "date": "July 22, 2026",
+          "time": "14:00",
+          "title": "Closed Seminar: Economics of Trust",
+          "location": "Online",
+          "type": "Seminar",
+          "category": "seminar"
+        },
+        {
+          "date": "August 5, 2026",
+          "time": "09:00",
+          "title": "Leadership Program: New Generation",
+          "location": "Lviv, Ukraine",
+          "type": "Program",
+          "category": "program"
+        },
+        {
+          "date": "August 18, 2026",
+          "time": "16:00",
+          "title": "Roundtable: Democratic Institutions",
+          "location": "Kyiv, Ukraine",
+          "type": "Roundtable",
+          "category": "roundtable"
+        }
+      ]
+    },
+    "news": {
+      "label": "Latest News",
+      "title": "News & Analytics",
+      "cta": "All News",
+      "items": [
+        {
+          "category": "Analytics",
+          "title": "Rebuilding Ukraine: New approaches to regional development",
+          "date": "June 10, 2026",
+          "readTime": "8 min"
+        },
+        {
+          "category": "Event",
+          "title": "Summary of Heritage's first open forum",
+          "date": "June 5, 2026",
+          "readTime": "5 min"
+        },
+        {
+          "category": "Research",
+          "title": "Leadership culture in Ukraine: State and perspectives",
+          "date": "May 28, 2026",
+          "readTime": "12 min"
+        }
+      ]
+    },
+    "support": {
+      "label": "Support",
+      "title": "Support our mission",
+      "text": "Your support enables us to implement programs, seminars and research for Ukraine's development.",
+      "options": [
+        { "title": "Donate", "text": "Contribute to the platform's development", "cta": "Donate" },
+        { "title": "Partnership", "text": "Propose a partnership to implement projects", "cta": "Partner With Us" },
+        { "title": "Membership", "text": "Become part of the community", "cta": "Apply" },
+        { "title": "Corporate Support", "text": "Programs for businesses and companies", "cta": "Learn More" }
+      ]
+    },
+    "contact": {
+      "label": "Contact",
+      "title": "Get in Touch",
+      "form": {
+        "name": "Your Name",
+        "email": "Email",
+        "subject": "Subject",
+        "message": "Message",
+        "submit": "Send"
+      },
+      "info": {
+        "email": "info@spadshchyna.org.ua",
+        "address": "Kyiv, Ukraine",
+        "addressLabel": "Address",
+        "social": "Follow Us"
+      }
+    },
+    "footer": {
+      "description": "An independent Ukrainian civic organization combining analytics, dialogue and leadership programs for the country's development.",
+      "col1Title": "Organization",
+      "col1Links": ["About Us", "Mission", "Team", "Charter", "Transparency"],
+      "col2Title": "Activities",
+      "col2Links": ["Programs", "Research", "Events", "News", "Community"],
+      "col3Title": "Legal",
+      "col3Links": ["Terms of Use", "Privacy Policy", "Organization Charter"],
+      "logoName": "Heritage",
+      "copyright": "© 2026 Heritage — Center for Leadership and Restoration of Ukraine. All rights reserved."
+    }
+  }
+}
